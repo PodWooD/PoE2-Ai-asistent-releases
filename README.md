@@ -2,7 +2,7 @@
 
 Český průvodce pro Path of Exile 2 ve Windows. Porovnává vybavení a pasivní strom podle vybraného buildu a počítá změny pomocí Path of Building 2. Doporučení jsou orientační. Aplikace sama neutrácí měnu ani body.
 
-**[Stáhnout poslední verzi pro Windows](https://github.com/PodWooD/PoE2-Ai-asistent-releases/releases/latest/download/PoE2Helper.exe)**
+**[Stáhnout pro Windows](https://poe.davidpolesny.cz/releases/latest/PoE2Helper.exe)** · **[Záložní stažení](https://github.com/PodWooD/PoE2-Ai-asistent-releases/releases/latest/download/PoE2Helper.exe)**
 
 ## První spuštění
 
@@ -13,8 +13,12 @@
 5. Ve **Zbrojnici** nastav rozpočet a měnu. **Celá výbava** projde dostupné sloty aktivní sady, až deset nabídek pro každý z nich. PoB přepočítá až 24 vybraných kombinací v rámci společného limitu. Kliknutím na položku otevřeš nabídky. Ověř cenu a vlastnosti. Pro výměnu jediného kusu vyber slot a zvol **Najít jeden kus**.
 6. V **Podpory a runy** zadávej anglické názvy oddělené čárkou. Podpory se testují pro hlavní schopnost nastavenou v PoB, runy pro vybraný kus. U modelové zásuvky ověř, zda ji lze ve hře vytvořit. Změny se počítají jednotlivě.
 
+## Hlášení problémů
+
+V **Nahlásit problém** popiš chybu a zkontroluj náhled. Přes **Odeslat bez účtu** odešleš jen zobrazený text správci na poe.davidpolesny.cz. Přiložení diagnostiky je volitelné. Hlášení se v aplikaci na serveru uchovává 30 dní. Poznamenej si vrácené číslo. Neuváděj osobní údaje ani hesla. Veřejný GitHub Issue je samostatná možnost s přihlášením.
+
 ## Aktualizace
 
-Stažení ani aktualizace nevyžadují GitHub účet. Od verze 1.5.0 se aplikace při startu a každých šest hodin zeptá na poslední veřejné vydání. Nový soubor ověří proti údajům vydání a nainstaluje po zavření. Nastavení najdeš v **Jak začít**. Starší verzi bez přístupu k aktualizacím jednou zavři a nahraď soubor stažený z této stránky.
+Stažení ani aktualizace nevyžadují GitHub účet. Od verze 1.8.0 aplikace při startu a každých šest hodin kontroluje poe.davidpolesny.cz. GitHub zůstává záložním zdrojem. Verze 1.5.0 až 1.7.2 získají novou adresu s aktualizací přes GitHub. Nový soubor ověří proti údajům vydání a nainstaluje po zavření. Nastavení najdeš v **Jak začít**. Starší verzi bez přístupu k aktualizacím jednou zavři a nahraď soubor stažený z této stránky.
 
-Aplikace není digitálně podepsaná. Kontrolní součet z GitHubu nenahrazuje podpis vydavatele. Jde o nezávislý projekt bez oficiálního spojení s Grinding Gear Games.
+Aplikace není digitálně podepsaná. Kontrolní součet ze serveru nenahrazuje podpis vydavatele. Jde o nezávislý projekt bez oficiálního spojení s Grinding Gear Games.
