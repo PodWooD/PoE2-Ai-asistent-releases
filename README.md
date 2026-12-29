@@ -7,10 +7,10 @@
 ## První spuštění
 
 1. Ulož `PoE2Helper.exe` do vlastní zapisovatelné složky. Ponech název souboru. Potřebuješ 64bitová Windows s .NET Framework 4.8 a anglickou verzi hry.
-2. V **Moje postava** zvol **Stáhnout a připravit PoB 2**. Aplikace stáhne přibližně 496 MB a připraví zvláštní kopii plánovače. Máš-li už tuto složku PoB2 z dřívějška, ponech ji vedle aplikace.
-3. Pro živou postavu potvrď přístup ke svému hernímu účtu v PoB 2 a vyber postavu. ChatGPT je volitelný. Před odesláním každého dotazu zkontroluj náhled.
+2. Při prvním spuštění tě průvodce provede propojením. Zvol **Stáhnout a připravit PoB 2**. Aplikace stáhne přibližně 496 MB a připraví zvláštní kopii plánovače. Existující složku PoB2 ponech vedle aplikace. Průvodce znovu otevřeš přes **Moje postava → Průvodce propojením s PoB 2**.
+3. V PoB 2 klikni na **Authorize with Path of Exile** a v prohlížeči potvrď přístup. Pokud se postava nevybere automaticky, vyber ligu, postavu a klikni na **Auto refresh**. V průvodci ověř jméno, úroveň, počet kusů výbavy a body ve stromu. ChatGPT je volitelný.
 4. Ve **Vybrat sestavu** načti návod. V **Kontrola** ověř fázi, ve **Strom pasivek** najdeš dalších až pět bodů. Překryvy otevřeš přes Ctrl+F9 a Ctrl+F10.
-5. Ve **Zbrojnici** vyber kus výbavy. Čísla 01–03 ukazují odhad priorit. Nastav rozpočet za kus a měnu a otevři oficiální obchod. Pro výpočet v PoB vlož nejvýš šest anglických popisů začínajících `Item Class:`. Pokud cena chybí, přidej na konec každého popisu například `Price: 3 exalted`.
+5. Ve **Zbrojnici** nastav rozpočet a měnu. **Celá výbava** projde dostupné sloty aktivní sady, až deset nabídek pro každý z nich. PoB přepočítá až 24 vybraných kombinací v rámci společného limitu. Kliknutím na položku otevřeš nabídky. Ověř cenu a vlastnosti. Pro výměnu jediného kusu vyber slot a zvol **Najít jeden kus**.
 6. V **Podpory a runy** zadávej anglické názvy oddělené čárkou. Podpory se testují pro hlavní schopnost nastavenou v PoB, runy pro vybraný kus. U modelové zásuvky ověř, zda ji lze ve hře vytvořit. Změny se počítají jednotlivě.
 
 ## Aktualizace
