@@ -15,6 +15,10 @@
 
 ## AI poradce
 
+V **AI poradci** nastav celkový rozpočet, zvol **Navrhnout společný nákup** a klikni na **Odeslat k analýze**. ChatGPT může navrhnout 2 až 4 kusy s různými požadavky. Zkontroluj návrh a vyber **Najít na trhu a porovnat**.
+
+Asistent prověří až 10 nabídek pro každý kus. PoB přepočítá až 24 vybraných kombinací v jednom rozpočtu. Uvidíš doporučené kusy, odkazy na nabídky, zbývající částku i to, co si zatím ponechat. Změnu rozpočtu můžeš přepočítat přes **Porovnat nákupy** bez dalšího dotazu na ChatGPT. Nákup potvrzuješ ve hře.
+
 Zeptej se, který kus výbavy vyměnit. U doporučení zkontroluj požadované vlastnosti, měnu a cenu. Kliknutím na **Najít na trhu a porovnat** spustíš hledání a přepočet v PoB. U jednoho předmětu lze vyžadovat současně až tři minima pro život, manu, atributy, odolnosti, rychlost pohybu na botách nebo fyzické DPS zbraně. S minimy AI se vynechávají unikáty. **Zrušit filtry AI** obnoví běžné hledání.
 
 ## Hlášení problémů
